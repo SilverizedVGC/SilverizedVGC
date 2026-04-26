@@ -7,5 +7,8 @@
 - ⚡ Fun fact: I play competitive Pokémon!
 
 ### 📊 GitHub Stats
+(Coming soon, links not working yet)
+<!--
 ![My Stats](https://vercel.app[SilverizedVGC]&show_icons=true&theme=radical)
 ![Top Langs](https://vercel.app[SilverizedVGC]&layout=compact&theme=radical)
+-->
