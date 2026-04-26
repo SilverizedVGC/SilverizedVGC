@@ -1,18 +1,14 @@
 ## Hi there 👋
 
-**SilverizedVGC/SilverizedVGC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 About Me
+- 🔭 I’m currently working on: Traffic Intelligence (AI Traffic Prediction)
+- 🌱 I’m currently learning: Linux, Git, LabVIEW, Python, Verilog
+- 📫 How to reach me: (coming soon)
+- ⚡ Fun fact: I play competitive Pokémon!
 
-This file is currently a work in progress.
-
+### 📊 GitHub Stats
+(Coming soon, links not working yet)
 <!--
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+![My Stats](https://vercel.app[SilverizedVGC]&show_icons=true&theme=radical)
+![Top Langs](https://vercel.app[SilverizedVGC]&layout=compact&theme=radical)
 -->
