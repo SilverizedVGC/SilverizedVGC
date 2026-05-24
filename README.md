@@ -2,7 +2,7 @@
 
 ### 👨‍💻 About Me
 - 🔭 I’m currently working on: Traffic Intelligence (AI Traffic Prediction)
-- 🌱 I’m currently learning: Linux, Git, LabVIEW, Python, Verilog
+- 🌱 I’m currently learning: Linux, Git, LabVIEW, C/C++, Python, Verilog
 - 📫 How to reach me: (coming soon)
 - ⚡ Fun fact: I play competitive Pokémon!
 
